@@ -1,0 +1,3 @@
+# Ignore the actually repos and there worktrees
+*.git
+.worktrees

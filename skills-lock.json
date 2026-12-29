@@ -84,13 +84,6 @@
       "source": "lumirelle/skills",
       "sourceType": "github"
     },
-    "justbump": {
-      "commit": "66d2945dec471a025b084254406ea4d9b9b1bdc0",
-      "computedHash": "051d181c08ad3c03591b792ab3e29eb422c536cf9b0b7e86a35b3b72e800fb1d",
-      "skillPath": "skills/maintaining/justbump/SKILL.md",
-      "source": "lumirelle/skills",
-      "sourceType": "github"
-    },
     "mise": {
       "commit": "5ef2409eae84aaaea64c41de474098761ec77961",
       "computedHash": "b16282e31e0b508bd3755efb59672a7fdabf3083958346ddd34dc77c7e95232f",
